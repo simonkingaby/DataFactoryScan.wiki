@@ -1,4 +1,3 @@
-# What's in the Solution?
 ## Solution Items
 ### DataFactoryPipeline Folder
 This folder contains the JSON and PowerShell needed to create the Data Factory Pipeline.
