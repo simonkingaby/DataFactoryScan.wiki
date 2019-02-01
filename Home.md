@@ -1,9 +1,9 @@
 # Welcome to the DataFactoryScan wiki!
 
 ## Contents
-[What's in the Solution?](What's-in-the-Solution%3F)
-[Creating the Azure Objects](Creating-the-Azure-Objects)
-[Configuring the Secrets](Configuring-the-Secrets)
-[Running the WebJob](Running-the-WebJob)
+1. [What's in the Solution?](What's-in-the-Solution%3F)
+2. [Creating the Azure Objects](Creating-the-Azure-Objects)
+3. [Configuring the Secrets](Configuring-the-Secrets)
+4. [Running the WebJob](Running-the-WebJob)
 
 
